@@ -1,0 +1,37 @@
+.footer {
+  margin-top: 6rem;
+  padding: 2rem 0 3rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.inner {
+  width: min(1200px, calc(100% - 3rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.block {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-text-muted);
+}
+
+.value {
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+@media (max-width: 800px) {
+  .inner {
+    width: calc(100% - 2rem);
+    grid-template-columns: 1fr;
+  }
+}

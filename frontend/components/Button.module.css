@@ -1,0 +1,44 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0 1.25rem;
+  border: 1px solid rgba(15, 39, 71, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--color-brand);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  border-color: rgba(15, 39, 71, 0.28);
+}
+
+.solid {
+  background: var(--color-brand);
+  color: white;
+}
+
+.ghost {
+  background: transparent;
+}
+
+.download {
+  background: rgba(15, 39, 71, 0.06);
+}
+
+.disabled {
+  opacity: 0.42;
+  pointer-events: none;
+}

@@ -1,0 +1,23 @@
+.card {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(180deg, rgba(15, 39, 71, 0.05), rgba(255, 255, 255, 0.9));
+  border: 1px solid rgba(15, 39, 71, 0.1);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.3rem;
+  color: var(--color-brand);
+}
+
+.location {
+  color: var(--color-text-muted);
+}
+
+.text {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  white-space: pre-line;
+}

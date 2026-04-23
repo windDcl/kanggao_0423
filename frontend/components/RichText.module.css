@@ -1,0 +1,28 @@
+.content {
+  display: grid;
+  gap: 1rem;
+  color: var(--color-text);
+}
+
+.content h2 {
+  margin: 1.5rem 0 0;
+  font-size: 1.8rem;
+  color: var(--color-brand);
+}
+
+.content h3 {
+  margin: 1rem 0 0;
+  font-size: 1.35rem;
+  color: var(--color-brand);
+}
+
+.content p,
+.content li {
+  color: var(--color-text-muted);
+  line-height: 2;
+}
+
+.content ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}

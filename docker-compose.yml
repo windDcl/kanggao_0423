@@ -1,0 +1,55 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: kanggao
+      POSTGRES_USER: kanggao
+      POSTGRES_PASSWORD: kanggao
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://kanggao:kanggao@postgres:5432/kanggao
+      SECRET_KEY: change-me-in-production
+      UPLOAD_ROOT: /app/uploads
+      AUTO_CREATE_TABLES: "true"
+      AUTO_SEED_DATA: "true"
+      ALLOWED_ORIGINS: http://localhost:3000
+    volumes:
+      - ./backend/uploads:/app/uploads
+    depends_on:
+      - postgres
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000/api
+      API_BASE_URL: http://backend:8000/api
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+
+  nginx:
+    image: nginx:1.27-alpine
+    depends_on:
+      - frontend
+      - backend
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./backend/uploads:/var/www/uploads:ro
+    ports:
+      - "8080:80"
+
+volumes:
+  postgres_data:
