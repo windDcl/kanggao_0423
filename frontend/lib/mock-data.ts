@@ -13,19 +13,19 @@ export const mockSite: SiteSettings = {
   id: 1,
   created_at: "2026-04-21T00:00:00.000Z",
   updated_at: "2026-04-21T00:00:00.000Z",
-  firm_name: "康高律师事务所",
+  firm_name: "康诰律师事务所",
   hero_tagline: "在不确定中，提供确定性的法律解决方案",
   hero_summary: "以审慎、结构化与长期主义的方式，为企业与机构客户提供可执行的法律支持。",
-  about_title: "关于康高",
-  about_summary: "康高专注于复杂商事、合规与争议解决事务，强调判断力、执行力与机构级协同。",
+  about_title: "关于康诰",
+  about_summary: "康诰专注于复杂商事、合规与争议解决事务，强调判断力、执行力与机构级协同。",
   about_content:
-    "康高律师事务所以克制、审慎、长期主义为核心方法，面向成长型企业、成熟机构与管理团队提供系统化法律支持。",
+    "康诰律师事务所以克制、审慎、长期主义为核心方法，面向成长型企业、成熟机构与管理团队提供系统化法律支持。",
   about_pdf_url: "/files/placeholder-profile.pdf",
   talent_statement: "我们寻找判断成熟、文字能力扎实、能在复杂事务中保持结构感的人。",
   address: "上海市浦东新区示例大道 88 号",
   phone: "+86 21 5555 8888",
   email: "hello@kanggao-law.com",
-  copyright_text: "© 2026 康高律师事务所",
+  copyright_text: "© 2026 康诰律师事务所",
 };
 
 export const mockTeam: TeamMember[] = [

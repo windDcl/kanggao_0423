@@ -1,11 +1,12 @@
 :root {
   --color-background: #ffffff;
-  --color-surface: #f2f2f2;
-  --color-brand: #0f2747;
-  --color-brand-soft: #203e63;
-  --color-text: #122033;
-  --color-text-muted: #5d6b7b;
-  --color-border: rgba(15, 39, 71, 0.12);
+  --color-surface: #f5f5f3;
+  --color-brand: #143152;
+  --color-brand-soft: #24496e;
+  --color-accent: #c99a5b;
+  --color-text: #14263a;
+  --color-text-muted: #667384;
+  --color-border: rgba(20, 49, 82, 0.12);
   --font-sans: "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-serif: "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", serif;
 }
@@ -20,9 +21,7 @@ html {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at top left, rgba(15, 39, 71, 0.06), transparent 22%),
-    linear-gradient(180deg, #ffffff 0%, #fbfbfc 100%);
+  background: #ffffff;
   color: var(--color-text);
   font-family: var(--font-sans);
 }
@@ -41,7 +40,7 @@ img {
 }
 
 .site-shell {
-  padding-top: 84px;
+  padding-top: 0;
 }
 
 .page-shell {

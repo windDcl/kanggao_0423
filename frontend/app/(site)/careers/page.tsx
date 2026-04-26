@@ -3,7 +3,7 @@ import { getCareers, getSiteData } from "@/lib/api";
 
 export const metadata = {
   title: "加入我们",
-  description: "查看康高律师事务所当前开放岗位与投递方式。",
+  description: "查看康诰律师事务所当前开放岗位与投递方式。",
 };
 
 export default async function CareersPage() {

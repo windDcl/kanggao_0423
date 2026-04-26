@@ -3,7 +3,7 @@ import { getResearch } from "@/lib/api";
 
 export const metadata = {
   title: "专业研究",
-  description: "阅读康高律师事务所的深度研究与长文本内容。",
+  description: "阅读康诰律师事务所的深度研究与长文本内容。",
 };
 
 export default async function ResearchPage() {

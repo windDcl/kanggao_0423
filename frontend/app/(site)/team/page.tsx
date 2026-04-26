@@ -3,7 +3,7 @@ import { getTeam } from "@/lib/api";
 
 export const metadata = {
   title: "专业团队",
-  description: "浏览康高律师事务所专业团队成员与详细履历。",
+  description: "浏览康诰律师事务所专业团队成员与详细履历。",
 };
 
 export default async function TeamPage() {

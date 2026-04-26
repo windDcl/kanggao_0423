@@ -3,7 +3,7 @@ import { getInsights } from "@/lib/api";
 
 export const metadata = {
   title: "专业资讯",
-  description: "阅读康高律师事务所最新专业资讯与观察。",
+  description: "阅读康诰律师事务所最新专业资讯与观察。",
 };
 
 export default async function InsightsPage() {

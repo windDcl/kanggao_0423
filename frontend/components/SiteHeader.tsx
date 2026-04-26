@@ -10,7 +10,6 @@ const navItems = [
   { href: "/about", label: "关于我们" },
   { href: "/team", label: "专业团队" },
   { href: "/insights", label: "专业资讯" },
-  { href: "/research", label: "专业研究" },
   { href: "/careers", label: "加入我们" },
 ];
 
@@ -29,12 +28,13 @@ export function SiteHeader() {
     <header className={[styles.header, scrolled ? styles.scrolled : ""].join(" ").trim()}>
       <div className={styles.inner}>
         <Link className={styles.brand} href="/">
-          KANGGAO
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="KANGGAO 康诰律师事务所" src="/images/site/logo.png" />
         </Link>
         <nav className={styles.nav}>
           {navItems.map((item) => (
             <Link
-              className={[styles.link, pathname === item.href ? styles.active : ""].join(" ").trim()}
+              className={[styles.link, pathname === item.href || pathname.startsWith(`${item.href}/`) ? styles.active : ""].join(" ").trim()}
               href={item.href}
               key={item.href}
             >

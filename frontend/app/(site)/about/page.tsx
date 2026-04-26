@@ -4,7 +4,7 @@ import { getSiteData } from "@/lib/api";
 
 export const metadata = {
   title: "关于我们",
-  description: "了解康高律师事务所的品牌立场、方法与机构信息。",
+  description: "了解康诰律师事务所的品牌立场、方法与机构信息。",
 };
 
 export default async function AboutPage() {
